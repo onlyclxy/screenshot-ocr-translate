@@ -1,0 +1,25 @@
+# ---- Visual Studio ----
+.vs/
+x64/
+Debug/
+Release/
+QtMsBuild/
+GeneratedFiles/
+*.user
+*.suo
+*.sdf
+*.aps
+*.ncb
+*.VC.db
+*.VC.opendb
+*.ipch
+*.tlog
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.log
+
+# ---- 构建产物 / 本地工具目录 ----
+dist/
+.workbuddy/
